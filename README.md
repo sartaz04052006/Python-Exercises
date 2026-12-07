@@ -6,7 +6,7 @@ The repository includes exercises on:
 - Functions – Writing reusable functions and understanding how they work.
 - Object-Oriented Programming (OOP) – Learning classes, objects, and basic OOP concepts.
 - Integrated Problem Solving – Combining different Python concepts to solve practical problems.
-My Goal : My goal is to become more confident in Python programming, develop a strong understanding of programming fundamentals, and improve my ability to solve problems independently. I'll keep adding new exercises as I learn more and explore advanced topics.
+ My Goal : My goal is to become more confident in Python programming, develop a strong understanding of programming fundamentals, and improve my ability to solve problems independently. I'll keep adding new exercises as I learn more and explore advanced topics.
 - Language: Python 3
 - Editor: VS Code
 - Version Control: Git & GitHub
