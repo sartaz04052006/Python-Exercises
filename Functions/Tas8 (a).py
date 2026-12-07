@@ -1,0 +1,5 @@
+countries = ("Bangladesh", "United States", "Canada", "France", "Germany", "United Kingdom", "United Arab Emirates")
+print("First element of the tuple : ", countries[0])
+print("Last element of the tuple : ", countries[-1])
+print("Last three elements of the tuple : ", countries[:-3])
+print("Tuple lenght : ", len(countries))
