@@ -1,0 +1,10 @@
+a = int(input("Enter a number :"))
+b = int(input("Enter another number :"))
+
+print("Sum :", a + b)
+print("Difference :", a - b)
+print("Product :", a * b)
+print("Division :", a / b)
+print("Floor Division :", a // b)
+print("Remainder :", a % b)
+print("Exponentiation :", a ** b)
